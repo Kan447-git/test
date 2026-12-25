@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Surprise</title>
+
+    <style>
+        /* GENERAL DESIGN */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f5f0e8;
+            color: #403b35;
+            font-family: Georgia, serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        /* MAIN CARD */
+
+        .card {
+            background: #fffdf8;
+            padding: 55px 35px;
+            width: 90%;
+            max-width: 500px;
+            border: 1px solid #ded6c9;
+            border-radius: 12px;
+            box-shadow: 0 12px 35px #00000012;
+            animation: appear 1.2s ease;
+        }
+
+        h1 {
+            font-size: 38px;
+            font-weight: normal;
+            margin-bottom: 18px;
+            color: #66745c;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        /* BUTTON */
+
+        button {
+            background: #78866b;
+            color: white;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 30px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #526147;
+            transform: translateY(-3px);
+        }
+
+        /* HIDDEN MESSAGE */
+
+        #message {
+            display: none;
+            margin-top: 30px;
+            padding: 20px;
+            border-top: 1px solid #ded6c9;
+            animation: appear 0.8s ease;
+        }
+
+        #message h2 {
+            color: #66745c;
+            font-weight: normal;
+            margin-bottom: 12px;
+        }
+
+        /* ANIMATION */
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <h1>A Little Something</h1>
+
+        <p>
+hi.
+        </p>
+
+        <button onclick="revealMessage()">
+            Open your surprise
+        </button>
+
+        <div id="message">
+
+            <h2>Surprise!</h2>
+
+            <p>
+                You've just opened your first
+                interactive website!
+
+                <br><br>
+
+                Made with HTML, CSS and JavaScript.
+            </p>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        function revealMessage() {
+
+            const message = document.getElementById("message");
+
+            message.style.display = "block";
+
+        }
+
+    </script>
+
+</body>
+</html>
